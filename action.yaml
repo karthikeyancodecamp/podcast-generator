@@ -11,9 +11,9 @@ inputs:
   email:
     description: "Commiter's email address"
     required: true
-    default: ${{default.actor}}@localhost
+    default: ${{github.actor}}@localhost
 
   name:
     description: "Commiter's name"
     required: true
-    derault: ${{default.actor}}
+    default: ${{github.actor}}
