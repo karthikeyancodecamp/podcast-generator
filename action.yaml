@@ -1,0 +1,19 @@
+name: "Podcast Generator"
+author: "Karthikeyan"
+description: "Generates a feed for a podcast from a YAML file"
+runs:
+  using: "docker"
+  image: "Dockerfile"
+branding:
+  icon: "git-branch"
+  color: "red"
+inputs:
+  email:
+    description: "Commiter's email address"
+    required: true
+    default: ${{default.actor}}@localhost
+
+  name:
+    description: "Commiter's name"
+    required: true
+    derault: ${{default.actor}}
